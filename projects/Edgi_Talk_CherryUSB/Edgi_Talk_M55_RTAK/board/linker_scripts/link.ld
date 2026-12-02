@@ -372,6 +372,9 @@ SECTIONS
 
         KEEP(*(.cy_dtcm))
 
+        /* Copy the global offset table to RAM with initialized data. */
+        *(.got .got.*)
+
         . = ALIGN(4);
 
         __data_end__ = .;
