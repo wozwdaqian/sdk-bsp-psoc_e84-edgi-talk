@@ -20,10 +20,10 @@
   </buildSpec>
   <natures>
     <nature>org.eclipse.cdt.core.cnature</nature>
+    <nature>org.eclipse.cdt.core.ccnature</nature>
     <nature>com.cypress.studio.app.cymodusnature</nature>
     <nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
     <nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
   </natures>
-  <name>Edgi_Talk_M55_RTAK</name>
   <linkedResources />
 </projectDescription>
